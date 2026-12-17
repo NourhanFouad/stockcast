@@ -1,0 +1,63 @@
+{
+  "seed": 7,
+  "horizon": 28,
+  "cutoffs": 4,
+  "results": {
+    "seen_skus": {
+      "ridge": {
+        "mae": 9.845,
+        "rmse": 13.19,
+        "wape": 0.117,
+        "mase": 0.702,
+        "windows": 80
+      },
+      "seasonal_naive": {
+        "mae": 17.239,
+        "rmse": 24.68,
+        "wape": 0.201,
+        "mase": 1.206,
+        "windows": 80
+      },
+      "moving_average": {
+        "mae": 17.57,
+        "rmse": 22.907,
+        "wape": 0.195,
+        "mase": 1.191,
+        "windows": 80
+      },
+      "improvement_vs_seasonal_naive": {
+        "mae": 0.429,
+        "rmse": 0.466,
+        "wape": 0.418
+      }
+    },
+    "held_out_skus": {
+      "ridge": {
+        "mae": 13.647,
+        "rmse": 18.708,
+        "wape": 0.106,
+        "mase": 0.814,
+        "windows": 16
+      },
+      "seasonal_naive": {
+        "mae": 24.894,
+        "rmse": 35.964,
+        "wape": 0.188,
+        "mase": 1.456,
+        "windows": 16
+      },
+      "moving_average": {
+        "mae": 23.88,
+        "rmse": 31.532,
+        "wape": 0.18,
+        "mase": 1.411,
+        "windows": 16
+      },
+      "improvement_vs_seasonal_naive": {
+        "mae": 0.452,
+        "rmse": 0.48,
+        "wape": 0.436
+      }
+    }
+  }
+}
